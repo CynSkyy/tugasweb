@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java</title>
+</head>
+<body>
+    <script>
+        alert("selamat datang");
+
+        function myFunction() {
+            let nama = "rasyid";
+            console.log(nama);
+        }
+        myFunction();
+
+        let angka;
+        function kondisi(){
+            let angka = 5;
+
+            if(angka%2 == 0){
+                console.log("angka adalah genap")
+            }else{
+                console.log("angka adalah ganjil")
+            }
+        }
+
+        kondisi();
+
+        function daftarmahasiswa(){
+            var nama;
+            nama = "alex";
+            console.log(nama);
+        }
+
+        daftarmahasiswa();
+
+        console.log("menghitung luas persegi panjang");
+        function hitungluaspersegipanjang(){
+            let panjang;
+            let lebar;
+            let hasil;
+
+            panjang = 10;
+            lebar =  20;
+            hasil = panjang * lebar;
+
+            console.log("panjang : " ,panjang);
+            console.log("lebar : " , lebar);
+            console.log("hasil luas persegi panjang : ");
+            console.log(hasil);
+        }
+
+        hitungluaspersegipanjang();
+
+        function perulangan(){
+            console.log("contoh perulangan");
+
+            let i = 0;
+            for(i;i<=100;i++){
+                console.log(i);    
+            }
+        }
+
+        perulangan();
+    </script>
+</body>
+</html>
